@@ -1,0 +1,8 @@
+{
+  firstname: 'Mary',
+  lastname: 'Ericsson',
+  totalprice: 719,
+  depositpaid: true,
+  bookingdates: { checkin: '2017-06-19', checkout: '2019-04-05' },
+  additionalneeds: 'Breakfast'
+}

@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","10770","validate the given date","Google Chrome","2026-11-05","passed","2026-11-05","","customreport\datepickerdropdown.spec.ts","",""
+"","11446","validate the given date","chromium","2026-11-05","passed","2026-11-05","","customreport\datepickerdropdown.spec.ts","",""
+"","11444","validate the given date","Microsoft Edge","2026-11-05","passed","2026-11-05","","customreport\datepickerdropdown.spec.ts","",""

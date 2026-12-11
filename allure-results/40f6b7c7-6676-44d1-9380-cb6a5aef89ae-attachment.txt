@@ -1,0 +1,8 @@
+{
+  firstname: 'Mary',
+  lastname: 'Smith',
+  totalprice: 397,
+  depositpaid: false,
+  bookingdates: { checkin: '2022-07-19', checkout: '2025-03-03' },
+  additionalneeds: 'Breakfast'
+}

@@ -1,0 +1,218 @@
+<testsuites id="" name="" tests="39" failures="3" skipped="6" errors="0" time="43.897644">
+<testsuite name="playwrightpractice.spec.ts" timestamp="2026-11-04T16:49:24.220Z" hostname="chromium" tests="13" failures="1" skipped="2" time="63.803" errors="0">
+<testcase name="1. add to cart button visible" classname="playwrightpractice.spec.ts" time="7.591">
+</testcase>
+<testcase name="2. Count items not having &quot;Out of stock" classname="playwrightpractice.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="3. Find items with &quot;In stock&quot;" classname="playwrightpractice.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="4. Find items with &quot;Out of stock&quot;" classname="playwrightpractice.spec.ts" time="8.58">
+</testcase>
+<testcase name="5. Verify elements using data-testid" classname="playwrightpractice.spec.ts" time="10.562">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\playwrightpractice-5-Verify-elements-using-data-testid-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [chromium] › playwrightpractice.spec.ts:34:10 › 5. Verify elements using data-testid ─────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByTestId('app')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('app') with timeout 5000ms
+      - waiting for getByTestId('app')
+
+
+      36 |       await page.waitForTimeout(2000);
+      37 |       const applefruit=page.getByTestId('app');
+    > 38 |       await expect(applefruit).toBeVisible();
+         |                                ^
+      39 |       const bananafruit=page.getByTestId('banana');
+      40 |       await expect(bananafruit).toBeVisible();
+      41 |       const orangefruit=page.getByTestId('orange');
+        at D:\PLAYWRIGHT\tests\playwrightpractice.spec.ts:38:32
+
+    Error Context: ..\test-results\playwrightpractice-5-Verify-elements-using-data-testid-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="6. Count all elements with test ids" classname="playwrightpractice.spec.ts" time="7.007">
+</testcase>
+<testcase name="7.Find &quot;Say goodbye&quot; button for John" classname="playwrightpractice.spec.ts" time="5.387">
+</testcase>
+<testcase name="8.Find &quot;Say hello&quot; button for Mary" classname="playwrightpractice.spec.ts" time="7.605">
+</testcase>
+<testcase name="9.Count &quot;Say hello&quot; buttons for John" classname="playwrightpractice.spec.ts" time="3.798">
+</testcase>
+<testcase name="10.Count &quot;Say goodbye&quot; buttons for Mary" classname="playwrightpractice.spec.ts" time="4.289">
+</testcase>
+<testcase name="11.Count all buttons for John" classname="playwrightpractice.spec.ts" time="3.948">
+</testcase>
+<testcase name="12.Find &quot;Subscribe&quot; buttons using multiple conditions" classname="playwrightpractice.spec.ts" time="2.431">
+</testcase>
+<testcase name="13.Find &quot;Unsubscribe&quot; button" classname="playwrightpractice.spec.ts" time="2.605">
+</testcase>
+</testsuite>
+<testsuite name="playwrightpractice.spec.ts" timestamp="2026-11-04T16:49:24.220Z" hostname="Microsoft Edge" tests="13" failures="1" skipped="2" time="58.45" errors="0">
+<testcase name="1. add to cart button visible" classname="playwrightpractice.spec.ts" time="6.79">
+</testcase>
+<testcase name="2. Count items not having &quot;Out of stock" classname="playwrightpractice.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="3. Find items with &quot;In stock&quot;" classname="playwrightpractice.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="4. Find items with &quot;Out of stock&quot;" classname="playwrightpractice.spec.ts" time="4.308">
+</testcase>
+<testcase name="5. Verify elements using data-testid" classname="playwrightpractice.spec.ts" time="10.197">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\playwrightpractice-5-Verify-elements-using-data-testid-Microsoft-Edge\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [Microsoft Edge] › playwrightpractice.spec.ts:34:10 › 5. Verify elements using data-testid ───────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByTestId('app')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('app') with timeout 5000ms
+      - waiting for getByTestId('app')
+
+
+      36 |       await page.waitForTimeout(2000);
+      37 |       const applefruit=page.getByTestId('app');
+    > 38 |       await expect(applefruit).toBeVisible();
+         |                                ^
+      39 |       const bananafruit=page.getByTestId('banana');
+      40 |       await expect(bananafruit).toBeVisible();
+      41 |       const orangefruit=page.getByTestId('orange');
+        at D:\PLAYWRIGHT\tests\playwrightpractice.spec.ts:38:32
+
+    Error Context: ..\test-results\playwrightpractice-5-Verify-elements-using-data-testid-Microsoft-Edge\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="6. Count all elements with test ids" classname="playwrightpractice.spec.ts" time="8.637">
+</testcase>
+<testcase name="7.Find &quot;Say goodbye&quot; button for John" classname="playwrightpractice.spec.ts" time="4.881">
+</testcase>
+<testcase name="8.Find &quot;Say hello&quot; button for Mary" classname="playwrightpractice.spec.ts" time="5.396">
+</testcase>
+<testcase name="9.Count &quot;Say hello&quot; buttons for John" classname="playwrightpractice.spec.ts" time="4.528">
+</testcase>
+<testcase name="10.Count &quot;Say goodbye&quot; buttons for Mary" classname="playwrightpractice.spec.ts" time="4.747">
+</testcase>
+<testcase name="11.Count all buttons for John" classname="playwrightpractice.spec.ts" time="5.02">
+</testcase>
+<testcase name="12.Find &quot;Subscribe&quot; buttons using multiple conditions" classname="playwrightpractice.spec.ts" time="2.111">
+</testcase>
+<testcase name="13.Find &quot;Unsubscribe&quot; button" classname="playwrightpractice.spec.ts" time="1.835">
+</testcase>
+</testsuite>
+<testsuite name="playwrightpractice.spec.ts" timestamp="2026-11-04T16:49:24.220Z" hostname="Google Chrome" tests="13" failures="1" skipped="2" time="47.949" errors="0">
+<testcase name="1. add to cart button visible" classname="playwrightpractice.spec.ts" time="5.7">
+</testcase>
+<testcase name="2. Count items not having &quot;Out of stock" classname="playwrightpractice.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="3. Find items with &quot;In stock&quot;" classname="playwrightpractice.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="4. Find items with &quot;Out of stock&quot;" classname="playwrightpractice.spec.ts" time="3.882">
+</testcase>
+<testcase name="5. Verify elements using data-testid" classname="playwrightpractice.spec.ts" time="8.876">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\playwrightpractice-5-Verify-elements-using-data-testid-Google-Chrome\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [Google Chrome] › playwrightpractice.spec.ts:34:10 › 5. Verify elements using data-testid ────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByTestId('app')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('app') with timeout 5000ms
+      - waiting for getByTestId('app')
+
+
+      36 |       await page.waitForTimeout(2000);
+      37 |       const applefruit=page.getByTestId('app');
+    > 38 |       await expect(applefruit).toBeVisible();
+         |                                ^
+      39 |       const bananafruit=page.getByTestId('banana');
+      40 |       await expect(bananafruit).toBeVisible();
+      41 |       const orangefruit=page.getByTestId('orange');
+        at D:\PLAYWRIGHT\tests\playwrightpractice.spec.ts:38:32
+
+    Error Context: ..\test-results\playwrightpractice-5-Verify-elements-using-data-testid-Google-Chrome\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="6. Count all elements with test ids" classname="playwrightpractice.spec.ts" time="4.748">
+</testcase>
+<testcase name="7.Find &quot;Say goodbye&quot; button for John" classname="playwrightpractice.spec.ts" time="6.01">
+</testcase>
+<testcase name="8.Find &quot;Say hello&quot; button for Mary" classname="playwrightpractice.spec.ts" time="3.732">
+</testcase>
+<testcase name="9.Count &quot;Say hello&quot; buttons for John" classname="playwrightpractice.spec.ts" time="4.411">
+</testcase>
+<testcase name="10.Count &quot;Say goodbye&quot; buttons for Mary" classname="playwrightpractice.spec.ts" time="3.196">
+</testcase>
+<testcase name="11.Count all buttons for John" classname="playwrightpractice.spec.ts" time="3.817">
+</testcase>
+<testcase name="12.Find &quot;Subscribe&quot; buttons using multiple conditions" classname="playwrightpractice.spec.ts" time="1.777">
+</testcase>
+<testcase name="13.Find &quot;Unsubscribe&quot; button" classname="playwrightpractice.spec.ts" time="1.8">
+</testcase>
+</testsuite>
+</testsuites>
