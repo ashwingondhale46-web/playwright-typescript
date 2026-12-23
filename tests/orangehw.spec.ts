@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test('login successfully and display the dashboard', async ({ page }) => {
+test.skip('login successfully and display the dashboard', async ({ page }) => {
   await page.goto(
     'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
   );

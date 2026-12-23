@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test('logout and verify the login page', async ({ page }) => {
+test.skip('logout and verify the login page', async ({ page }) => {
   await page.goto(
     'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
   );

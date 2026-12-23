@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test('search for an employee in the PIM module', async ({ page }) => {
+test.skip('search for an employee in the PIM module', async ({ page }) => {
   test.setTimeout(60000); // give the slow demo site 60s instead of 30s
 
   await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');

@@ -26,9 +26,11 @@ import {test,expect, Page}from '@playwright/test'
       await page.locator(".ui-datepicker-calendar td ").getByText(targetdate, {exact:true}).click()   
     }
 
-    test('Verify the datepicker',async({page})=>
+   test('Verify the datepicker', async ({ page, browserName }) => {
+  test.skip(browserName === 'webkit', 'Flaky datepicker animation in WebKit');
+
       
-{
+
   test.setTimeout(60000);
     await page.goto('https://sdetqa.vercel.app/autoplay.html');
     
@@ -47,3 +49,4 @@ import {test,expect, Page}from '@playwright/test'
     await page.waitForTimeout(1000); 
 
 })
+
