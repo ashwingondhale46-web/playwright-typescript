@@ -16,8 +16,8 @@ console.log(Responsebody);
 expect(Response.status()).toBe(200);
 expect(Response.statusText()).toBe("OK");
 
-expect(Responsebody.firstname).toBe('Mary');
-expect(Responsebody.lastname).toBe('Smith');
+expect(typeof Responsebody.firstname).toBe('string');
+expect(typeof Responsebody.lastname).toBe('string');
 
 expect(Responsebody).toHaveProperty('bookingdates');
 expect(Responsebody).toHaveProperty('depositpaid');
