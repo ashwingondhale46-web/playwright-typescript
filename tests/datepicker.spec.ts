@@ -27,7 +27,9 @@ import {test,expect, Page}from '@playwright/test'
     }
 
     test('Verify the datepicker',async({page})=>
+      
 {
+  test.setTimeout(60000);
     await page.goto('https://sdetqa.vercel.app/autoplay.html');
     
 

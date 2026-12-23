@@ -1,6 +1,6 @@
 import {test,expect,request} from "@playwright/test";
 import fs from 'fs'
-import path from "path/win32";
+import path from "path";
 
 const basseURL = "https://restful-booker.herokuapp.com/booking"
 

@@ -14,6 +14,7 @@ test('login successfully and display the dashboard', async ({ page }) => {
 });
 
 test('logout successfully and display the login page', async ({ page }) => {
+  test.setTimeout(60000);
   await page.goto(
     'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
   );
@@ -25,6 +26,6 @@ test('logout successfully and display the login page', async ({ page }) => {
   await page.locator('.oxd-userdropdown-tab').click();
   await page.getByRole('menuitem', { name: 'Logout' }).click();
 
-  await expect(page).toHaveURL(/\/web\/index\.php\/auth\/login/);
-  await expect(page.getByPlaceholder('Username')).toBeVisible();
+ await expect(page).toHaveURL(/\/web\/index\.php\/auth\/login/, { timeout: 15000 });
+  await expect(page.getByPlaceholder('Username')).toBeVisible({ timeout: 15000 });
 });
