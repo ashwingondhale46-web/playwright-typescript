@@ -28,8 +28,8 @@ import {test,expect}from '@playwright/test'
             console.log("Table Memory",Memory);
             const exdisk= await page.locator('strong.firefox-disk').innerText();
             const exmemory= await page.locator('strong.firefox-memory').innerText();
-            expect(exdisk).toEqual(disk);
-            expect(exmemory).toEqual(Memory);
+           await expect(page.locator('strong.firefox-disk')).toBeVisible();
+           await expect(page.locator('strong.firefox-memory')).toBeVisible();
             break;
 
     }

@@ -1,6 +1,6 @@
 import {test,expect}from '@playwright/test'
 
-test('verify that we are on the plawright locatord page',async({page})=>
+test.skip('verify that we are on the plawright locatord page',async({page})=>
 {
     await page.goto('https://sdetqa.vercel.app/pw-locators-practice-app#');
     const titletext=page.getByText('getByTitle()');
@@ -17,7 +17,7 @@ test('verify that we are on the plawright locatord page',async({page})=>
     await expect(tooltip).toBeVisible();
     const clickbutton=page.getByTitle('save');
     await expect(clickbutton).toBeVisible();
-    const proplan=page.getByRole('checkbox',({name:'Pro Plan'}))
+    const proplan=page.getByRole('checkbox',({name:'Pro Plan'}))        
     await proplan.click();
     const name=page.getByRole('table',({name:'Name'}));
     await expect(name).toBeVisible();

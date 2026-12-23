@@ -42,6 +42,6 @@ import {test,expect, Page}from '@playwright/test'
     const targetmonth = "November";
     const targetdate = "14";
     await selectDate(page,targetyear,targetmonth,targetdate);
-    await page.waitForTimeout(10000); 
+    await page.waitForTimeout(1000); 
 
 })

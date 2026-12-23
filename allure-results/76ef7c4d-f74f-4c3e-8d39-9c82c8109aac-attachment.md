@@ -1,0 +1,892 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: orangePimSearch.spec.ts >> search for an employee in the PIM module
+- Location: tests\orangePimSearch.spec.ts:3:5
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator: getByRole('option', { name: /123445 34/i }).first()
+Expected: visible
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" getByRole('option', { name: /123445 34/i }).first() with timeout 5000ms
+  - waiting for getByRole('option', { name: /123445 34/i }).first()
+
+```
+
+```yaml
+- complementary:
+  - navigation "Sidepanel":
+    - link "client brand banner":
+      - /url: https://www.orangehrm.com/
+      - img "client brand banner"
+    - textbox "Search"
+    - button ""
+    - separator
+    - list:
+      - listitem:
+        - link "Admin":
+          - /url: /web/index.php/admin/viewAdminModule
+      - listitem:
+        - link "PIM":
+          - /url: /web/index.php/pim/viewPimModule
+      - listitem:
+        - link "Leave":
+          - /url: /web/index.php/leave/viewLeaveModule
+      - listitem:
+        - link "Time":
+          - /url: /web/index.php/time/viewTimeModule
+      - listitem:
+        - link "Recruitment":
+          - /url: /web/index.php/recruitment/viewRecruitmentModule
+      - listitem:
+        - link "My Info":
+          - /url: /web/index.php/pim/viewMyDetails
+      - listitem:
+        - link "Performance":
+          - /url: /web/index.php/performance/viewPerformanceModule
+      - listitem:
+        - link "Dashboard":
+          - /url: /web/index.php/dashboard/index
+      - listitem:
+        - link "Directory":
+          - /url: /web/index.php/directory/viewDirectory
+      - listitem:
+        - link "Maintenance":
+          - /url: /web/index.php/maintenance/viewMaintenanceModule
+      - listitem:
+        - link "Claim":
+          - /url: /web/index.php/claim/viewClaimModule
+          - img
+          - text: Claim
+      - listitem:
+        - link "Buzz":
+          - /url: /web/index.php/buzz/viewBuzz
+- banner:
+  - heading "PIM" [level=6]
+  - link "Upgrade":
+    - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+    - button "Upgrade"
+  - list:
+    - listitem:
+      - img "profile picture"
+      - paragraph: manda user
+      - text: 
+  - navigation "Topbar Menu":
+    - list:
+      - listitem: Configuration 
+      - listitem:
+        - link "Employee List":
+          - /url: "#"
+      - listitem:
+        - link "Add Employee":
+          - /url: "#"
+      - listitem:
+        - link "Reports":
+          - /url: "#"
+      - button ""
+- heading "Employee Information" [level=5]
+- button ""
+- separator
+- text: Employee Name
+- textbox "Type for hints...": 123445 34
+- listbox:
+  - option "Searching...."
+- text: Employee Id
+- textbox
+- text: Employment Status -- Select --  Include Current Employees Only  Supervisor Name
+- textbox "Type for hints..."
+- text: Job Title -- Select --  Sub Unit -- Select -- 
+- separator
+- button "Reset"
+- button "Search"
+- button " Add"
+- separator
+- text: (146) Records Found
+- table:
+  - rowgroup:
+    - row " Id  First (& Middle) Name  Last Name  Job Title  Employment Status  Sub Unit  Supervisor  Actions":
+      - columnheader "":
+        - checkbox ""
+        - text: 
+      - columnheader "Id "
+      - columnheader "First (& Middle) Name "
+      - columnheader "Last Name "
+      - columnheader "Job Title "
+      - columnheader "Employment Status "
+      - columnheader "Sub Unit "
+      - columnheader "Supervisor "
+      - columnheader "Actions"
+  - rowgroup:
+    - row " dfgsjsjdh 123445 34 444444  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "dfgsjsjdh"
+      - cell "123445 34"
+      - cell "444444"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0295 99N75 425 5TlV  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0295"
+      - cell "99N75 425"
+      - cell "5TlV"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0312 A8DCo 4Ys 010Z  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0312"
+      - cell "A8DCo 4Ys"
+      - cell "010Z"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " E20780 Aarav Test20780  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "E20780"
+      - cell "Aarav"
+      - cell "Test20780"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " E21021 Aarav Test21021  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "E21021"
+      - cell "Aarav"
+      - cell "Test21021"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " QA1866889 Aaravccj Patelgsn  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "QA1866889"
+      - cell "Aaravccj"
+      - cell "Patelgsn"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 01715 Amelia Brown  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "01715"
+      - cell "Amelia"
+      - cell "Brown"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0360 aniket t t  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0360"
+      - cell "aniket t"
+      - cell "t"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " QA2362 AOLTest Employee  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "QA2362"
+      - cell "AOLTest"
+      - cell "Employee"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0367 Ash J Tyson  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0367"
+      - cell "Ash J"
+      - cell "Tyson"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 2137561501 Auto Se Test2137561501  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "2137561501"
+      - cell "Auto Se"
+      - cell "Test2137561501"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 2139488002 Auto Se Test2139488002  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "2139488002"
+      - cell "Auto Se"
+      - cell "Test2139488002"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " E018784 Auto80725 Test User80725  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "E018784"
+      - cell "Auto80725 Test"
+      - cell "User80725"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0393 Automation Tester  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0393"
+      - cell "Automation"
+      - cell "Tester"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " LAMFORD002 Avery Lamford Kim  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "LAMFORD002"
+      - cell "Avery Lamford"
+      - cell "Kim"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " MARMERE002 Avery Marmere Kim Morgan Lee  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "MARMERE002"
+      - cell "Avery Marmere"
+      - cell "Kim"
+      - cell
+      - cell
+      - cell
+      - cell "Morgan Lee"
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0303 bala kumar ravi  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0303"
+      - cell "bala kumar"
+      - cell "ravi"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0292 bmrtahvwhibmrtahvwhi hbfqkhjfqbhbfqkhjfqb  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0292"
+      - cell "bmrtahvwhibmrtahvwhi"
+      - cell "hbfqkhjfqbhbfqkhjfqb"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0320 Charles Carter  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0320"
+      - cell "Charles"
+      - cell "Carter"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 00392 Charlotte Smith  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "00392"
+      - cell "Charlotte"
+      - cell "Smith"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0363 Christopher Mcmillan  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0363"
+      - cell "Christopher"
+      - cell "Mcmillan"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0290 dhbrukkuzldhbrukkuzl ibuvlwtfsfibuvlwtfsf  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0290"
+      - cell "dhbrukkuzldhbrukkuzl"
+      - cell "ibuvlwtfsfibuvlwtfsf"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0294 DHINA KARAN P  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0294"
+      - cell "DHINA KARAN"
+      - cell "P"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 09557 Emily Jones  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "09557"
+      - cell "Emily"
+      - cell "Jones"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 1235 FName Mname LName  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "1235"
+      - cell "FName Mname"
+      - cell "LName"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftdkux ltsxgy  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftdkux"
+      - cell "ltsxgy"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue fthnvn ltwrrt  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "fthnvn"
+      - cell "ltwrrt"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue fthnvn ltwrrt  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "fthnvn"
+      - cell "ltwrrt"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue fthyfv ltrhtm  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "fthyfv"
+      - cell "ltrhtm"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftioiu ltpugr  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftioiu"
+      - cell "ltpugr"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftioiu ltpugr  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftioiu"
+      - cell "ltpugr"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftioiu ltpugr  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftioiu"
+      - cell "ltpugr"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftioiu ltpugr  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftioiu"
+      - cell "ltpugr"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftndlm ltdyyf  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftndlm"
+      - cell "ltdyyf"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftpjte ltpzkj  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftpjte"
+      - cell "ltpzkj"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftyseo ltzbbp  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftyseo"
+      - cell "ltzbbp"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftyseo ltzbbp  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftyseo"
+      - cell "ltzbbp"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftyseo ltzbbp  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftyseo"
+      - cell "ltzbbp"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftyseo ltzbbp  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftyseo"
+      - cell "ltzbbp"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftyseo ltzbbp  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftyseo"
+      - cell "ltzbbp"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ATPValue ftyseo ltzbbp  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ATPValue"
+      - cell "ftyseo"
+      - cell "ltzbbp"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0315hh hh hh  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0315hh"
+      - cell "hh"
+      - cell "hh"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " QA3260825 Ishalqb Sharmazwu  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "QA3260825"
+      - cell "Ishalqb"
+      - cell "Sharmazwu"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0365 James Butler  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0365"
+      - cell "James"
+      - cell "Butler"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0367010 Jobin Mathew Sam  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0367010"
+      - cell "Jobin Mathew"
+      - cell "Sam"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " ID02167841 John David Doe  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "ID02167841"
+      - cell "John David"
+      - cell "Doe"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " E2612231 John Michael Smith  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "E2612231"
+      - cell "John Michael"
+      - cell "Smith"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " E261223101 John Michael Smith  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "E261223101"
+      - cell "John Michael"
+      - cell "Smith"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0413 John Test Smith  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0413"
+      - cell "John Test"
+      - cell "Smith"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+    - row " 0303 joker john selvam  ":
+      - cell "":
+        - checkbox ""
+        - text: 
+      - cell "0303"
+      - cell "joker john"
+      - cell "selvam"
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell " ":
+        - button ""
+        - button ""
+- navigation "Pagination Navigation":
+  - list:
+    - listitem:
+      - button "1"
+    - listitem:
+      - button "2"
+    - listitem:
+      - button "3"
+    - listitem:
+      - button ""
+- paragraph: OrangeHRM OS 5.9.1
+- paragraph:
+  - text: © 2005 - 2026
+  - link "OrangeHRM, Inc":
+    - /url: http://www.orangehrm.com
+  - text: . All rights reserved.
+```
+
+# Test source
+
+```ts
+  1  | import { expect, test } from '@playwright/test';
+  2  | 
+  3  | test('search for an employee in the PIM module', async ({ page }) => {
+  4  |   test.setTimeout(60000); // give the slow demo site 60s instead of 30s
+  5  | 
+  6  |   await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
+  7  |   await page.getByPlaceholder('Username').fill('Admin');
+  8  |   await page.getByPlaceholder('Password').fill('admin123');
+  9  |   await page.getByRole('button', { name: 'Login' }).click();
+  10 | 
+  11 |  
+  12 |   await expect(page).toHaveURL(/\/dashboard\/index/);
+  13 | 
+  14 |   await page.getByRole('link', { name: 'PIM' }).click();
+  15 |   
+  16 |   await expect(
+  17 |   page.getByRole('heading', { name: 'Employee Information' })
+  18 | ).toBeVisible({ timeout: 15000 });
+  19 | 
+  20 |   const firstEmployee = page.locator('.oxd-table-body .oxd-table-row').first();
+  21 |   await expect(firstEmployee).toBeVisible();
+  22 |   
+  23 |   const cells = firstEmployee.locator('.oxd-table-cell');
+  24 |   const firstName = (await cells.nth(2).innerText()).trim();
+  25 |   const lastName = (await cells.nth(3).innerText()).trim();
+  26 |   const employeeName = `${firstName} ${lastName}`;
+  27 | 
+  28 |  const employeeNameInput = page.getByPlaceholder('Type for hints...').first();
+  29 | await employeeNameInput.fill(firstName);
+  30 | const option = page.getByRole('option', { name: new RegExp(firstName, 'i') }).first();
+> 31 | await expect(option).toBeVisible();
+     |                      ^ Error: expect(locator).toBeVisible() failed
+  32 | await option.click();
+  33 | await page.getByRole('button', { name: 'Search' }).click();
+  34 |  await expect(
+  35 |   page.locator('.oxd-table-body .oxd-table-row').filter({ hasText: firstName }).first()
+  36 | ).toBeVisible();
+  37 | });
+  38 | 
+```

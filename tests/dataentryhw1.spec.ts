@@ -89,7 +89,7 @@ test.describe('Data Entry Form',()=>{
 //    await page.waitForTimeout(3000);
 // })
  test('10. Leave all fields empty and click Submit.',async({page})=>{  
-    const submitbutton=page.locator('button[type=submit]');
+   const submitbutton = page.getByRole('button', { name: 'Submit' });
      await expect(submitbutton).toBeVisible();
      await expect(submitbutton).toBeEnabled();
      await submitbutton.click();

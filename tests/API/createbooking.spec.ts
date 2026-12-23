@@ -1,10 +1,11 @@
 import {test,expect, request} from "@playwright/test";
 import fs from "fs"
+import path from "path/win32";
 
 const baseurl = "https://restful-booker.herokuapp.com/booking";
 test("create booking with static testing",async({request})=>{
  
-const jsonfile = "D:\\PLAYWRIGHT\\tests\\DATA\\Createbooking.json"
+const jsonfile = path.join(__dirname, '..', 'DATA', 'Createbooking.json');
 const payloaddata= JSON.parse(fs.readFileSync(jsonfile,"utf8"))
 
 const Response = await request.post(`${baseurl}`,{data:payloaddata});

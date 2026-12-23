@@ -10,7 +10,7 @@ test('verify that we are on plawright locators page',async({page})=>
     await expect(inputtext).toContainText('by their placeholder text.');
     const placeholdername=page.getByPlaceholder('Enter your full name');
     await placeholdername.fill('ashwin gondhale');
-    const placeholdernumber=page.getByPlaceholder('placeholder="Phone number (xxx-xxx-xxxx)');
+    const placeholdernumber=page.getByPlaceholder('Phone number (xxx-xxx-xxxx)');
     await placeholdernumber.fill('9998888222');
     const placeholdermsg=page.getByPlaceholder('Type your message here...');
     await placeholdermsg.fill('good morning testers');
