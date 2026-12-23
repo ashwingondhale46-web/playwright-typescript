@@ -1,5 +1,5 @@
 import {expect, test} from '@playwright/test';
-import { SignUpPage } from './pages/SignUpPage';
+import { SignUpPage } from '../pages/SignUpPage';
 
 test.describe("DemoBlaze Test",()=>{
     test.beforeEach(async({page})=>{

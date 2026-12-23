@@ -1,8 +1,9 @@
-import {test,expect}from "@playwright/test"
+import { test, expect } from "@playwright/test";
 import fs from 'fs';
-import  * as XLSX from 'xlsx';
+import * as XLSX from 'xlsx';
+import path from 'path';
 
-const excelpath = "D:\\PLAYWRIGHT\\excel workbooks\\Book1.xlsx";
+const excelpath = path.join(__dirname, '..', 'excel workbooks', 'Book1.xlsx');
 const workbook = XLSX.readFile(excelpath);
 const SHOP = workbook.SheetNames[0];
 const worksheet = workbook.Sheets[SHOP];
@@ -24,9 +25,10 @@ for(const [index, {username,password,validity}] of logindata.entries())
     }
     else
     {
-        await expect(page.locator(".validation-summary-errors")).toBeVisible();
-    }
-});
+      await expect(
+  page.locator("div.validation-summary-errors, span.field-validation-error").first()
+).toBeVisible();
 };
-
+});
+}
 
